@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Join Request</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>📋 Join Request</h2>
+    <form id="requestForm" enctype="multipart/form-data">
+      <label>1. In-Game Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label>2. Account ID:</label>
+      <input type="text" id="account" name="account" pattern="^[0-9]+$" required />
+
+      <label>3. How Many OB Pets?</label>
+      <select id="petCount" name="petCount" required>
+        <option value="">-- Select --</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5+">5+</option>
+      </select>
+
+      <div id="petInputArea"></div>
+
+      <label>4. Region:</label>
+      <select id="region" name="region" required>
+        <option value="">-- Select Region --</option>
+        <option>Asia</option>
+        <option>EU</option>
+        <option>America</option>
+      </select>
+
+      <label>5. Can You Build and AFK?</label>
+      <select id="afk" name="afk" required>
+        <option value="">-- Select --</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>6. Can You VC (Voice Chat)?</label>
+      <select id="vc" name="vc" required>
+        <option value="">-- Select --</option>
+        <option>Yes</option>
+        <option>No</option>
+      </select>
+
+      <label>7. Your Discord Username:</label>
+      <input
+        type="text"
+        id="discord"
+        name="discord"
+        placeholder="e.g., user#1234"
+        required
+      />
+
+      <label>8. Screenshot of Account (image):</label>
+      <input type="file" name="screenshot" accept="image/*" required>
+
+      <button type="submit">✅ Submit</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
